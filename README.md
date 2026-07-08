@@ -28,7 +28,7 @@ Featured Projects
      * Designed secure RESTful endpoints with comprehensive request validation.
      * Managed relational data structures and schema orchestration using Entity Framework Core.
    
-   Tech Stack: C#, ASP.NET Core Web API, MS SQL Server, Git. 🔗 [View GitHub Repository](https://github.com/michaelkosisochukwu2-art/)
+   Tech Stack: C#, ASP.NET Core Web API, MS SQL Server, Git. 🔗 [View GitHub Repository](https://github.com/ConclaseAcademy/gatherly-backend-api)
 
 2. FlexiData API
    Description: A high-throughput backend API core built to manage, process, and route automated data bundle transactions to telecom provider gateways.
@@ -48,5 +48,5 @@ Testimonials
 
 Let's Connect!
 Location: Lagos, Nigeria
-LinkedIn: https://ng.linkedin.com/in/michael-kosisochukwu
-Email: michaelkosisochukwu@gmail.com
+LinkedIn: [https://ng.linkedin.com/in/michael-kosisochukwu](https://www.linkedin.com/in/michael-okpalaugo-b5a9643a6?utm_source=share_via&utm_content=profile&utm_medium=member_ios)
+Email: michaelkosisochukwu2@gmail.com
